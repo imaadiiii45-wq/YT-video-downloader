@@ -28,6 +28,46 @@ Built using **yt-dlp** and **Python GUI (Tkinter/Kivy/CustomTkinter)**.
 ## 🛠️ Installation
 
 ### 1. Clone the Repository
-```bash
-git clone https://github.com/imaadiiii45-wq/yt-downloader.git
-cd yt-downloader
+
+ git clone https://github.com/imaadiiii45-wq/yt-downloader.git
+ cd yt-downloader
+
+2. Create Virtual Environment (Optional but Recommended)
+
+
+
+3. Install Requirements
+pip install customtkinter 
+
+⚙️ FFmpeg Setup
+
+This project requires FFmpeg for converting audio/video.
+
+🖥 Windows
+
+Download FFmpeg from [FFmeg](https://ffmpeg.org/download.html)
+
+(Choose the Windows build, e.g., from gyan.dev or BtbN builds).
+
+Extract the .zip file.
+
+Copy the bin folder path (it contains ffmpeg.exe).
+
+Add it to your System PATH:
+
+Search Environment Variables in Windows
+
+Edit Path → Add new → Paste bin folder path
+
+
+
+
+▶️ Usage
+
+Run the script:
+
+python main.py
+
+
+Paste a YouTube URL → Select format (Video/Audio) → Click Download
+
